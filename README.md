@@ -50,6 +50,7 @@ Every app below belongs to its original authors and is linked to its official re
 | Element | Matrix chat client | [element-hq/element-android](https://github.com/element-hq/element-android) |
 | K-9 Mail / Thunderbird | Open-source email client | [thunderbird/thunderbird-android](https://github.com/thunderbird/thunderbird-android) |
 | Tusky | Mastodon client | [tuskyapp/Tusky](https://github.com/tuskyapp/Tusky) |
+| yoio | Brazilian rule-based chatbot for Android (no AI/LLM): learns from conversation, builds its own replies, searches public sources; optional username/password account | [bitchballout/yoio-bot](https://github.com/bitchballout/yoio-bot) |
 
 ## Utilities
 
